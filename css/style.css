@@ -1051,5 +1051,34 @@ section.visible {
         gap: 20px;
 
     }
+    .logo img {
+        width: 150px;
+        height: 48px;
+    }
 
+}
+/* =========================
+   LOGO
+========================= */
+
+.logo {
+    display: flex;
+
+    align-items: center;
+
+    transition: 0.3s;
+}
+
+
+.logo img {
+    width: 180px;
+
+    height: 55px;
+
+    object-fit: contain;
+}
+
+
+.logo:hover {
+    transform: translateY(-2px);
 }

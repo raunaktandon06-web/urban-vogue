@@ -1,0 +1,13 @@
+<svg width="180" height="55" viewBox="0 0 180 55" xmlns="http://www.w3.org/2000/svg">
+
+    <rect width="45" height="45" rx="8" fill="#1b1b1b"></rect>
+
+    <text x="7" y="32" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#c8a77f">
+        UV
+    </text>
+
+    <text x="57" y="30" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#1b1b1b">
+        Urban Vogue
+    </text>
+
+</svg>
